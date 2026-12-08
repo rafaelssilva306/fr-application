@@ -1,0 +1,32 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug executable 'fr-application'",
+            "type": "lldb",
+            "request": "launch",
+            "cargo": {
+                "args": [
+                    "build",
+                    "--bin=fr-application"
+                ]
+            },
+            "cwd": "${workspaceFolder}",
+            "terminal": "integrated",
+            "args": []
+        },
+        {
+            "name": "Debug unit tests in executable 'fr-application'",
+            "type": "lldb",
+            "request": "launch",
+            "cargo": {
+                "args": [
+                    "test",
+                    "--no-run",
+                    "--bin=fr-application"
+                ]
+            },
+            "cwd": "${workspaceFolder}"
+        }
+    ]
+}
